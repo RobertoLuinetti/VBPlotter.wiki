@@ -14,9 +14,13 @@ Then use the commad SetDisplayPhysicalArea to define:
 2) physical position of bootom/left corner of plotter area into PictureBox
 3) physical dimension of plotter area 
  
-SetDisplayPhysicalArea(VpicGraph As PictureBox, XWAreaPix As Single, YHAreaPix As Single, X0pix As Single, Y0pix As 
+_**SetDisplayPhysicalArea**_(VpicGraph As PictureBox, XWAreaPix As Single, YHAreaPix As Single, X0pix As Single, Y0pix As 
 Single, XWDisplayPix As Single, YHDisplayPix As Single) 
 
-VpicGraph name of used PictureBox 
-XWAreaPix 
-
+_**VpicGraph**_ name of used PictureBox 
+_**XWAreaPix**_ Horizontal physical dimension of PictureBox (number of pixel)
+_**YHAreaPix**_ Vertical physical dimension of PictureBox (number of pixel)
+_**X0pix**_ Physical position of left/bottom corner of plotter area
+_**Y0pix**_ Physical position of left/bottom corner of plotter area
+_**XWDisplayPix**_ Horizontal physical dimension of plotter area (number of pixel)
+_**YHDisplayPix**_ Vertical physical dimension of plotter area (number of pixel)
