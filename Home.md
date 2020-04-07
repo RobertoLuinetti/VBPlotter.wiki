@@ -5,7 +5,18 @@ The commands available are partly inspired by graphical commands used in HP's Ro
 ![Graph example](https://user-images.githubusercontent.com/63187365/78716484-419d5b00-791f-11ea-8a6b-cbf873e5aeb3.png)
 
 To use library you first need to include a PictureBox in your form:
+
 ![Form Setup](https://user-images.githubusercontent.com/63187365/78718739-1f0d4100-7923-11ea-9cec-5e9e75c81417.png)
 
+Then use the commad SetDisplayPhysicalArea to define:
 
+1) physical size of PictureBox 
+2) physical position of bootom/left corner of plotter area into PictureBox
+3) physical dimension of plotter area 
+ 
+SetDisplayPhysicalArea(VpicGraph As PictureBox, XWAreaPix As Single, YHAreaPix As Single, X0pix As Single, Y0pix As 
+Single, XWDisplayPix As Single, YHDisplayPix As Single) 
+
+VpicGraph name of used PictureBox 
+XWAreaPix 
 
