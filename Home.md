@@ -1,6 +1,10 @@
 This library is written in Visual Studio 2019 VB.net, you can include this library in your project to draw in a selected graphic area of the screen using logical coordinates instead of physical coordinates.
 
-The commands available are partly inspired by graphical commands used in HP's Rocky Mountain BASIC language, specialized in measuring instruments management via the IEEE 488 interface bus (HP-IB), distribution is no longer available.
+The commands available with VBPlotter are partly inspired by graphical commands used in HP's Rocky Mountain BASIC language, specialized in measuring instruments management via the IEEE 488 interface bus (HP-IB), distribution of RMB is no longer available.
+
+Graphic commands available in RMB allowed to create scientific graphs quickly without having to get lost in complicated topographical transformations to manage graphic display, remember that in VB.net the axes origin in a PictureBox is located at the top left and all the commands to draw points and lines they use physical coordinates thus complicating the representation of a graph
+
+Here a sample picture generated with VBPlotter lib:
 
 ![Graph example](https://user-images.githubusercontent.com/63187365/78716484-419d5b00-791f-11ea-8a6b-cbf873e5aeb3.png)
 
@@ -124,6 +128,8 @@ _**Plot**_(gr As Graphics, C As Color, x1 As Single, y1 As Single)
 * _**C**_ Defined color
 * _**X1**_ X1 point
 * _**Y1**_ Y1 point
+
+Plot and Draw command include a routine to crop value outside the logical area
 
 DrawLogicRect allow you to draw rectangle in logical coordinates:
 
