@@ -25,13 +25,17 @@ Single, XWDisplayPix As Single, YHDisplayPix As Single)
 * _**XWDisplayPix**_ Horizontal physical dimension of plotter area (number of pixel)
 * _**YHDisplayPix**_ Vertical physical dimension of plotter area (number of pixel)
 
-**SetScale**(XL As Single, XR As Single, YB As Single, YT As Single) * _**XL**_ (XLeft) ee * _**XR**_ (XRight) ff * _**YB**_ (YBottom) ff * _**YT**_ (YTop) ff
+**SetScale**(XL As Single, XR As Single, YB As Single, YT As Single) 
+* _**XL**_ (XLeft) ee 
+* _**XR**_ (XRight) ff 
+* _**YB**_ (YBottom) ff 
+* _**YT**_ (YTop) ff
 
-        Dim bm As New Bitmap(Xwide, Ywide)            'initialize graphics step 1/3
-        Dim gr As Graphics = Graphics.FromImage(bm)   'initialize graphics step 2/3
-        gr.Clear(Color.Black)                         'initialize graphics step 3/3
+Dim bm As New Bitmap(Xwide, Ywide)            'initialize graphics step 1/3
+Dim gr As Graphics = Graphics.FromImage(bm)   'initialize graphics step 2/3
+gr.Clear(Color.Black)                         'initialize graphics step 3/3
 
-Frame(gr As Graphics, P As Pen)
+_**Frame**_(gr As Graphics, P As Pen)
 gr
 P
 
