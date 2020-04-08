@@ -4,7 +4,7 @@ The commands available are partly inspired by graphical commands used in HP's Ro
 
 ![Graph example](https://user-images.githubusercontent.com/63187365/78716484-419d5b00-791f-11ea-8a6b-cbf873e5aeb3.png)
 
-Below the diagram of coordinate system
+Below the diagram of coordinate system of the library, note that the origin of the axes of the PictureBox Area is positioned bottom/left instead of top/left as expected by the PictureBox object, in this way the assignment of the origin is more easy as well as the assignment of the logical scale.
 
 ![image](https://user-images.githubusercontent.com/63187365/78826317-986b6900-79e1-11ea-9535-ebff36b8dc8d.png)
 
