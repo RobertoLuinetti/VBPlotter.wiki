@@ -6,7 +6,7 @@ The commands available are partly inspired by graphical commands used in HP's Ro
 
 Below the diagram of coordinate system
 
-![image](https://user-images.githubusercontent.com/63187365/78825299-044cd200-79e0-11ea-8f08-9a24fdb514bc.png)
+![image](https://user-images.githubusercontent.com/63187365/78826317-986b6900-79e1-11ea-9535-ebff36b8dc8d.png)
 
 To use library you first need to include a PictureBox in your form:
 
