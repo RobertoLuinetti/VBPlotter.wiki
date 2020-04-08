@@ -24,3 +24,76 @@ Single, XWDisplayPix As Single, YHDisplayPix As Single)
 * _**Y0pix**_ Physical position of left/bottom corner of plotter area
 * _**XWDisplayPix**_ Horizontal physical dimension of plotter area (number of pixel)
 * _**YHDisplayPix**_ Vertical physical dimension of plotter area (number of pixel)
+
+Sub SetScale(XL As Single, XR As Single, YB As Single, YT As Single)
+XL (XLeft) 
+XR (XRight)
+YB (YBottom)
+YT (YTop)
+
+        Dim bm As New Bitmap(Xwide, Ywide)            'initialize graphics step 1/3
+        Dim gr As Graphics = Graphics.FromImage(bm)   'initialize graphics step 2/3
+        gr.Clear(Color.Black)                         'initialize graphics step 3/3
+
+Frame(gr As Graphics, P As Pen)
+gr
+P
+
+Axes(gr As Graphics, P As Pen, XCenter As Single, YCenter As Single, Optional Xtick As Single = 0, Optional Ytick As Single = 0)
+gr
+P
+XCenter 
+YCenter 
+Optional Xtick
+Optional Ytick 
+
+Grid(gr As Graphics, P As Pen, XCenter As Single, YCenter As Single, Xstep As Single, Ystep As Single)
+gr
+P
+XCenter 
+YCenter 
+Xstep 
+Ystep 
+
+GraphTitle(gr As Graphics, Title As String, Font As String, Size As Single)
+gr
+Title
+Font
+Size
+
+XTitle(gr As Graphics, Title As String, Font As String, Size As Single)
+gr
+Title
+Font
+Size
+
+YTitle(gr As Graphics, Title As String, Font As String, Size As Single)
+gr
+Title
+Font
+Size
+
+XTickLabel(gr As Graphics, XCenter As Single, TiskStep As Single, Font As String, Size As Single)
+gr
+XCenter 
+TiskStep 
+Font 
+Size 
+
+YTickLabel(gr As Graphics, Ycenter As Single, TiskStep As Single, Font As String, Size As Single)
+
+Draw(gr As Graphics, P As Pen, x1 As Single, y1 As Single, x2 As Single, y2 As Single)
+
+Plot(gr As Graphics, C As Color, x1 As Single, y1 As Single)
+
+DrawLogicRect(gr As Graphics, C As Color, RX0 As Single, RY0 As Single, Xw As Single, Yh As Single)
+
+GetPhysicalCoords(ByVal XL As Single, ByVal YL As Single, ByRef XP As Single, ByRef YP As Single)
+
+
+
+
+
+
+
+
