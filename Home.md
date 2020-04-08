@@ -1,14 +1,14 @@
-This library is written in Visual Studio 2019 VB.net, you can include this library in your project to draw in a selected graphic area of the screen using logical coordinates instead of physical coordinates.
+This library is written in Visual Studio 2019 VB.net, you can include this library in your project to draw using logical coordinates instead of physical coordinates .
 
 The commands available with VBPlotter are partly inspired by graphical commands used in HP's Rocky Mountain BASIC language, specialized in measuring instruments management via the IEEE 488 interface bus (HP-IB), distribution of RMB is no longer available.
 
-Graphic commands available in RMB allowed to create scientific graphs quickly without having to get lost in complicated topographical transformations to manage graphic display, remember that in VB.net the axes origin in a PictureBox is located at the top left and all the commands to draw points and lines they use physical coordinates thus complicating the representation of a graph
+Graphic commands available in RMB allowed to create scientific graphs quickly without having to get lost in complicated topographical transformations to manage graphic display, remember that in VB.net the axes origin in a PictureBox is located at the top left and all commands to draw points and lines they use physical coordinates thus complicating the representation of a graph
 
 Here a sample picture generated with VBPlotter lib:
 
 ![Graph example](https://user-images.githubusercontent.com/63187365/78716484-419d5b00-791f-11ea-8a6b-cbf873e5aeb3.png)
 
-Below the diagram of coordinate system of the library, note that the origin of the axes of the PictureBox Area is positioned bottom/left instead of top/left as expected by the PictureBox object, in this way the assignment of the origin is more easy as well as the assignment of the logical scale.
+Below the diagram of coordinate system of the library, note that the origin of the axes of the PictureBox Area is positioned bottom/left instead of top/left as expected by the PictureBox object, in this way assignment of origin is more easy as well as assignment of logical scale.
 
 ![image](https://user-images.githubusercontent.com/63187365/78826317-986b6900-79e1-11ea-9535-ebff36b8dc8d.png)
 
