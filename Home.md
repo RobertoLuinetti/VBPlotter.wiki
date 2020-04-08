@@ -31,9 +31,9 @@ Single, XWDisplayPix As Single, YHDisplayPix As Single)
 * _**YB**_ (YBottom) ff 
 * _**YT**_ (YTop) ff
 
-_Dim bm As New Bitmap(Xwide, Ywide)            'initialize graphics step 1/3_
-_Dim gr As Graphics = Graphics.FromImage(bm)   'initialize graphics step 2/3_
-_gr.Clear(Color.Black)                         'initialize graphics step 3/3_
+* _Dim bm As New Bitmap(Xwide, Ywide)            'initialize graphics step 1/3_
+* _Dim gr As Graphics = Graphics.FromImage(bm)   'initialize graphics step 2/3_
+* _gr.Clear(Color.Black)                         'initialize graphics step 3/3_
 
 _**Frame**_(gr As Graphics, P As Pen)
 gr
