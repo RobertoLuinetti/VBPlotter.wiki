@@ -29,70 +29,117 @@ Single, XWDisplayPix As Single, YHDisplayPix As Single)
 * _**XWDisplayPix**_ Horizontal physical dimension of plotter area (number of pixel)
 * _**YHDisplayPix**_ Vertical physical dimension of plotter area (number of pixel)
 
-**SetScale**(XL As Single, XR As Single, YB As Single, YT As Single) 
-* _**XL**_ (XLeft) ee 
-* _**XR**_ (XRight) ff 
-* _**YB**_ (YBottom) ff 
-* _**YT**_ (YTop) ff
+After defined physical area you have to define logical coordinate using scale command:
 
-* _Dim bm As New Bitmap(Xwide, Ywide)            'initialize graphics step 1/3_
-* _Dim gr As Graphics = Graphics.FromImage(bm)   'initialize graphics step 2/3_
-* _gr.Clear(Color.Black)                         'initialize graphics step 3/3_
+**SetScale**(XL As Single, XR As Single, YB As Single, YT As Single) 
+* _**XL**_ (XLeft) Minimum logical value of X 
+* _**XR**_ (XRight) Maximum logical value of X
+* _**YB**_ (YBottom) Minimum logical value of Y
+* _**YT**_ (YTop) Maximum logical value of Y
+
+To bind plotter library to PictureBox follow these step:
+
+![image](https://user-images.githubusercontent.com/63187365/78828365-e46bdd00-79e4-11ea-84a7-8b6bf21c04ad.png)
+
+with Frame command you can draw a frame around the display area:
 
 _**Frame**_(gr As Graphics, P As Pen)
-gr
-P
+* _**gr**_ Pointer to display
+* _**P**_ Defined color Pen
 
-_**Axes**_(gr As Graphics, P As Pen, XCenter As Single, YCenter As Single, Optional Xtick As Single = 0, Optional Ytick As Single = 0)
-gr
-P
-XCenter 
-YCenter 
-Optional Xtick
-Optional Ytick 
+You can draw axes passing through a defined origin and specify also a minor mark reference
+
+_**Axes**_(gr As Graphics, P As Pen, XCenter As Single, YCenter As Single, Optional Xmark As Single = 0, Optional Ymark As Single = 0)
+* _**gr**_ Pointer to display
+* _**P**_ Defined color Pen
+* _**XCenter**_ Origin for X axis
+* _**YCenter**_ Origin for Y axis
+* _**Optional Xmark**_ Minor X mark spacing
+* _**Optional Ymark**_ Minor Y mark spacing
+
+To better read graph we can use GRID command to draw X and Y reference lines
 
 _**Grid**_(gr As Graphics, P As Pen, XCenter As Single, YCenter As Single, Xstep As Single, Ystep As Single)
-gr
-P
-XCenter 
-YCenter 
-Xstep 
-Ystep 
+* _**gr**_ Pointer to display
+* _**P**_ Defined color Pen
+* _**XCenter**_ Origin for X axis
+* _**YCenter**_ Origin for Y axis
+* _**Xstep**_ Distance between two X grid lines
+* _**Ystep**_ Distance between two Y grid lines
+
+A title can be easily added to graph with Graph Title command
 
 _**GraphTitle**_(gr As Graphics, Title As String, Font As String, Size As Single)
-gr
-Title
-Font
-Size
+* _**gr**_ Pointer to display
+* _**Title**_ Title of the graph
+* _**Font**_ Font for title
+* _**Size**_ Size of title
+
+same way for X axis title
 
 _**XTitle**_(gr As Graphics, Title As String, Font As String, Size As Single)
-gr
-Title
-Font
-Size
+* _**gr**_ Pointer to display
+* _**Title**_ Title of the graph
+* _**Font**_ Font for title
+* _**Size**_ Size of title
+
+same way for Y axis title
 
 _**YTitle**_(gr As Graphics, Title As String, Font As String, Size As Single)
-gr
-Title
-Font
-Size
+* _**gr**_ Pointer to display
+* _**Title**_ Title of the graph
+* _**Font**_ Font for title
+* _**Size**_ Size of title
 
-_**XTickLabel**_(gr As Graphics, XCenter As Single, TiskStep As Single, Font As String, Size As Single)
-gr
-XCenter 
-TiskStep 
-Font 
-Size 
+a number near vertical grid on X axis can be placed with command XmarkLabel :
 
-_**YTickLabel**_(gr As Graphics, Ycenter As Single, TiskStep As Single, Font As String, Size As Single)
+_**XmarkLabel**_(gr As Graphics, XCenter As Single, MarkStep As Single, Font As String, Size As Single)
+* _**gr**_ Pointer to display
+* _**XCenter**_ Origin of Xgrid 
+* _**MarkStep**_ logical distance between two vertical lines
+* _**Font**_ Font for title
+* _**Size**_ Size of title
+
+a number near horizontal grid on Y axis can be placed with command YmarkLabel :
+
+_**YmarkLabel**_(gr As Graphics, Ycenter As Single, MarkStep As Single, Font As String, Size As Single)
+* _**gr**_ Pointer to display
+* _**YCenter**_ Origin of Ygrid 
+* _**MarkStep**_ logical distance between two horizontal lines
+* _**Font**_ Font for title
+* _**Size**_ Size of title
+
+now all is ready to draw lines or plot point with draw and plot command:
 
 _**Draw**_(gr As Graphics, P As Pen, x1 As Single, y1 As Single, x2 As Single, y2 As Single)
+* _**gr**_ Pointer to display
+* _**P**_ Defined color Pen
+* _**X1**_ X1 point
+* _**Y1**_ Y1 point
+* _**X2**_ X2 point
+* _**Y2**_ Y2 point
 
 _**Plot**_(gr As Graphics, C As Color, x1 As Single, y1 As Single)
+* _**gr**_ Pointer to display
+* _**C**_ Defined color
+* _**X1**_ X1 point
+* _**Y1**_ Y1 point
+
+DrawLogicRect allow you to draw rectangle in logical coordinates:
 
 _**DrawLogicRect**_(gr As Graphics, C As Color, RX0 As Single, RY0 As Single, Xw As Single, Yh As Single)
+* _**gr**_ Pointer to display
+* _**C**_ Defined color
+* _**RX0**_ X point of left bottom logical postion of rectangle
+* _**RY0**_ Y point of left bottom logical postion of rectangle
+
+GetPhysicalCoords return physical coordinates of specified logical coordinates:
 
 _**GetPhysicalCoords**_(ByVal XL As Single, ByVal YL As Single, ByRef XP As Single, ByRef YP As Single)
+* _**XL**_ X point in logical domain
+* _**YL**_ Y point in logical domain
+* _**XP**_ X point in physical domain
+* _**YP**_ Y point in physical domain
 
 
 
